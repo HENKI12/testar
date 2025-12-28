@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Mobile AR Viewer</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/addons/p5.sound.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: black;
+      font-family: Arial, sans-serif;
+    }
+
+    #ui {
+      position: fixed;
+      bottom: 20px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      z-index: 10;
+    }
+
+    .btn {
+      padding: 12px 18px;
+      font-size: 14px;
+      border: none;
+      border-radius: 8px;
+      background: #ff9800;
+      color: white;
+    }
+
+    .btn.active {
+      background: #4caf50;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="ui">
+    <button class="btn" onclick="selectAsset('duck')">Duck</button>
+    <button class="btn" onclick="selectAsset('fish')">Fish</button>
+    <button class="btn" onclick="resetAR()">Reset</button>
+  </div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
